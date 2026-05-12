@@ -1,2 +1,2 @@
-# UniVessel
-Code for UniVessel (MICCAI 2026)
+# Cross-domain Controllable Generation Enables Zero-shot Fundus Image Analysis
+Code for our early-accepted MICCAI 2026 paper. Coming soon!
